@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My First Website</title>
+</head>
+<body>
+    <h1>Welcome to Lafro</h1>
+    <p>Empowering education through technology.</p>
+    <button>Get Started</button>
+</body>
+</html>
